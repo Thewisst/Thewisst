@@ -53,9 +53,7 @@
 
 | Proyecto | Qué demuestra | Stack |
 | :-- | :-- | :-- |
-| **[FinTrack](https://github.com/Thewisst/fintrack)** | App full-stack con 14 tests y CI: modelo de datos, validación, API JSON | `Python` `FastAPI` `SQLite` |
 | **[CountCal](https://github.com/Thewisst/countcal)** | Integración con IA: foto → macronutrientes y registro diario | `Python` `Streamlit` `Gemini` |
-| **ExactaPay** | Proyecto integrador: modelado del dominio de pagos y documentación | `Análisis` `SQL` |
 
 ## 🎓 Formación
 
