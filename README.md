@@ -81,7 +81,7 @@
 
 ### Ruta de ciberseguridad · Platzi
 
-[![Platzi](https://img.shields.io/badge/Ver_ruta_completa-121F3D?style=for-the-badge&logo=platzi&logoColor=98CA3F)](https://platzi.com/@iefaz.miguelgomez113/)
+[![Platzi]
 
 - **Fundamentos** — redes informáticas de Internet y fundamentos de computación.
 - **Defensa y gestión** — seguridad para equipos técnicos, estrategia para empresas, protección de datos (DLP) y privacidad.
