@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:134e4a&height=200&section=header&text=Miguel%20G%C3%B3mez&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20con%20Python%20%C2%B7%20SQL%20%C2%B7%20Seguridad%20de%20la%20informaci%C3%B3n&descAlignY=56&descSize=17" width="100%" alt="Miguel Gómez" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0F766E&center=true&vCenter=true&width=650&lines=Python+%2B+SQL+%2B+Linux;Aprendo+seguridad+para+escribir+mejor+c%C3%B3digo;Construyo+cosas+que+funcionan+y+se+entienden" width="650" height="60" alt="Escribiendo..." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0F766E&center=true&vCenter=true&width=650&lines=Python+%2B+SQL+%2B+Linux;La+seguridad+me+hace+escribir+mejor+c%C3%B3digo;Construyo+cosas+que+funcionan+y+se+entienden" width="650" height="60" alt="Escribiendo..." />
 
 <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="360" alt="Programando" />
 
@@ -12,8 +12,8 @@
 
 - 🎓 Estudiante de **Técnico Profesional en Sistemas** en el TdeA (Medellín).
 - 🛠️ Me gusta el backend: modelar datos, validar entradas y dejar pruebas.
-- 🔐 En formación en **seguridad de la información**: riesgos, controles y desarrollo seguro.
-- 🌱 Aprendiendo **Docker**, despliegue y SQL sobre datos reales.
+- 🔐 Aplico buenas prácticas de **seguridad de la información**: análisis de riesgos, controles y desarrollo seguro.
+- 🌱 Docker, despliegue y SQL sobre datos reales.
 - 🎯 Busco mi primera oportunidad como **desarrollador junior** o **soporte TI**.
 
 ## 🧰 Stack
@@ -37,7 +37,7 @@
 
 </div>
 
-### 🔐 Seguridad (formación)
+### 🔐 Seguridad
 
 <div align="center">
 
@@ -56,12 +56,12 @@
 | **[CountCal](https://github.com/Thewisst/countcal)** | Integración con IA: foto → macronutrientes y registro diario | `Python` `Streamlit` `Gemini` |
 | **[discord-meme-bot](https://github.com/Thewisst/discord-meme-bot)** | Bot de Discord con cooldown, validación de respuestas y tests | `Python` `discord.py` `httpx` |
 
-## 🎓 Formación
+## 🎓 Formación y conocimientos
 
-- **Ciberseguridad 2026 · Estud-ia (Corpogem)** — en curso, 6 sesiones: tríada CIA, análisis de riesgos, phishing, criptografía y controles ISO 27002, defensa en profundidad, SSDLC, CVE/CVSS y operación de SOC.
-- **Learn SQL · Codédex** — capítulo 1 de 4: `SELECT`, `DISTINCT`, `WHERE`, `LIKE`, `BETWEEN`, `ORDER BY`.
-- **Python · Codédex** — bot de Discord que consume una API REST y publica memes.
-- **Linux en la práctica** — servidor Ubuntu propio por SSH, servicios y modelos locales.
+- **Ciberseguridad** — tríada CIA, análisis de riesgos, phishing e ingeniería social, criptografía, controles ISO 27002, defensa en profundidad, SSDLC, CVE/CVSS y operación de SOC.
+- **SQL** — `SELECT`, `DISTINCT`, `WHERE`, `LIKE`, `BETWEEN`, `ORDER BY` y diseño de consultas.
+- **Python** — scripts, consumo de APIs REST y un bot de Discord funcional.
+- **Linux** — administración de un servidor Ubuntu por SSH, servicios y modelos locales.
 
 ## 🐍 Actividad
 
