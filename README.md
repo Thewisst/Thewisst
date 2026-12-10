@@ -13,6 +13,7 @@
 - 🎓 Estudiante de **Técnico Profesional en Sistemas** en el TdeA (Medellín).
 - 🛠️ Me gusta el backend: modelar datos, validar entradas y dejar pruebas.
 - 🔐 Aplico buenas prácticas de **seguridad de la información**: análisis de riesgos, controles y desarrollo seguro.
+- 🌐 Fundamentos de **redes** con certificación CCNA.
 - 🌱 Docker, despliegue y SQL sobre datos reales.
 - 🎯 Busco mi primera oportunidad como **desarrollador junior** o **soporte TI**.
 
@@ -29,6 +30,7 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Cisco](https://img.shields.io/badge/CCNA-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 <br>
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![SSH](https://img.shields.io/badge/SSH-4D4D4D?style=for-the-badge&logo=gnubash&logoColor=white)
@@ -62,6 +64,14 @@
 - **SQL** — `SELECT`, `DISTINCT`, `WHERE`, `LIKE`, `BETWEEN`, `ORDER BY` y diseño de consultas.
 - **Python** — scripts, consumo de APIs REST y un bot de Discord funcional.
 - **Linux** — administración de un servidor Ubuntu por SSH, servicios y modelos locales.
+
+## 📜 Certificaciones
+
+| Certificación | Entidad | Año |
+| :-- | :-- | :-- |
+| **Cisco Certified Network Associate (CCNA)** | Cisco Networking Academy | — |
+| **AI Skills Fest 2026** | Microsoft | 2026 |
+| **Obsidian: Tu Segundo Cerebro con IA** | Hola Mundo | — |
 
 ## 🐍 Actividad
 
