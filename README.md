@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:134e4a&height=200&section=header&text=Miguel%20G%C3%B3mez&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20con%20Python%20%C2%B7%20SQL%20%C2%B7%20Seguridad%20de%20la%20informaci%C3%B3n&descAlignY=56&descSize=17" width="100%" alt="Miguel Gómez" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:134e4a&height=200&section=header&text=Miguel%20%C3%81ngel%20G%C3%B3mez%20Vargas&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20con%20Python%20%C2%B7%20SQL%20%C2%B7%20Seguridad%20de%20la%20informaci%C3%B3n&descAlignY=56&descSize=17" width="100%" alt="Miguel Gómez" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0F766E&center=true&vCenter=true&width=650&lines=Python+%2B+SQL+%2B+Linux;La+seguridad+me+hace+escribir+mejor+c%C3%B3digo;Construyo+cosas+que+funcionan+y+se+entienden" width="650" height="60" alt="Escribiendo..." />
 
@@ -13,7 +13,7 @@
 - 🎓 Estudiante de **Técnico Profesional en Sistemas** en el TdeA (Medellín).
 - 🛠️ Me gusta el backend: modelar datos, validar entradas y dejar pruebas.
 - 🔐 Aplico buenas prácticas de **seguridad de la información**: análisis de riesgos, controles y desarrollo seguro.
-- 🌐 Fundamentos de **redes** con certificación CCNA.
+- 🖥️ **Soporte de hardware** y fundamentos de Python certificados por Cisco Networking Academy.
 - 🌱 Docker, despliegue y SQL sobre datos reales.
 - 🎯 Busco mi primera oportunidad como **desarrollador junior** o **soporte TI**.
 
@@ -30,7 +30,8 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Cisco](https://img.shields.io/badge/CCNA-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco_Networking_Academy-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Soporte de hardware](https://img.shields.io/badge/Soporte_de_hardware-6b7280?style=for-the-badge)
 <br>
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![SSH](https://img.shields.io/badge/SSH-4D4D4D?style=for-the-badge&logo=gnubash&logoColor=white)
@@ -67,11 +68,13 @@
 
 ## 📜 Certificaciones
 
-| Certificación | Entidad | Año |
+| Certificación | Entidad | Fecha |
 | :-- | :-- | :-- |
-| **Cisco Certified Network Associate (CCNA)** | Cisco Networking Academy | — |
+| **Hardware and Upgrade Support** | Cisco Networking Academy · TdeA | sep 2026 |
+| **Conceptos Básicos de Hardware de Computadora** | Cisco Networking Academy · TdeA | sep 2026 |
+| **Fundamentos de Python 1** | Cisco Networking Academy · TdeA | sep 2026 |
+| **Obsidian: Tu Segundo Cerebro con IA** | Hola Mundo | sep 2026 |
 | **AI Skills Fest 2026** | Microsoft | 2026 |
-| **Obsidian: Tu Segundo Cerebro con IA** | Hola Mundo | — |
 
 ## 🐍 Actividad
 
