@@ -1,54 +1,76 @@
-# Hola, soy Miguel Gómez 👋
+<div align="center">
 
-Estudiante de **Técnico Profesional en Sistemas** (TdeA, Medellín) construyendo
-software real mientras aprendo: backend con Python y SQL, bases de datos bien
-modeladas y automatización de tareas con scripts.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:134e4a&height=200&section=header&text=Miguel%20G%C3%B3mez&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Estudiante%20de%20Sistemas%20%C2%B7%20Backend%20con%20Python&descAlignY=56&descSize=17" width="100%" alt="Miguel Gómez" />
 
-> Busco mi primera oportunidad como desarrollador junior / soporte técnico.
-> Me interesa entender el problema antes de escribir código y dejar las cosas
-> funcionando, documentadas y con pruebas.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0F766E&center=true&vCenter=true&width=620&lines=Python+%2B+SQL+%2B+Linux;Construyo+cosas+que+funcionan+y+se+entienden;Aprendiendo+backend+una+app+a+la+vez" alt="Escribiendo..." />
 
----
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="380" alt="Programando" />
 
-### 🛠️ Con lo que trabajo
+</div>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel_avanzado-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+## 👋 Sobre mí
 
----
+- 🎓 Estudiante de **Técnico Profesional en Sistemas** en el TdeA (Medellín).
+- 🛠️ Me gusta el backend: modelar datos, validar entradas y dejar pruebas.
+- 🌱 Aprendiendo **Docker**, despliegue y SQL sobre datos reales.
+- 🎯 Busco mi primera oportunidad como **desarrollador junior** o **soporte TI**.
+- 💬 Pregúntame por mis proyectos de Python o por cómo paso datos de Excel a SQL.
 
-### 📌 Proyectos destacados
+## 🧰 Stack
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+<br>
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<br>
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel_avanzado-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+</div>
+
+## 📌 Proyectos
 
 | Proyecto | Qué demuestra | Stack |
-| --- | --- | --- |
-| **[FinTrack](https://github.com/Thewisst/fintrack)** | App full-stack con tests, CI: modelo de datos, validación, API JSON | Python · FastAPI · SQLite |
-| **[CountCal](https://github.com/Thewisst/countcal)** | Integración con IA: foto → macronutrientes, registro diario | Python · Streamlit · Gemini |
-| **ExactaPay** | Proyecto integrador: análisis, modelado del dominio de pagos y documentación | Análisis · SQL · Documentación |
+| :-- | :-- | :-- |
+| **[FinTrack](https://github.com/Thewisst/fintrack)** | App full-stack con 14 tests y CI: modelo de datos, validación, API JSON | `Python` `FastAPI` `SQLite` |
+| **[CountCal](https://github.com/Thewisst/countcal)** | Integración con IA: foto → macronutrientes y registro diario | `Python` `Streamlit` `Gemini` |
+| **ExactaPay** | Proyecto integrador: modelado del dominio de pagos y documentación | `Análisis` `SQL` |
 
----
+## 🐍 Actividad
 
-### 📊 GitHub en números
+<div align="center">
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Thewisst&show_icons=true&hide_border=true&theme=default&locale=es&count_private=true" alt="Estadísticas de GitHub" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thewisst&layout=compact&hide_border=true&locale=es&langs_count=6" alt="Lenguajes más usados" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thewisst/Thewisst/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thewisst/Thewisst/output/github-contribution-grid-snake.svg" />
+  <img alt="Gráfico de contribuciones" src="https://raw.githubusercontent.com/Thewisst/Thewisst/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
 
----
+</div>
 
-### 🌱 Ahora mismo
+<!--
+  Tarjetas de estadísticas: cuando tengas 3-4 repos publicados, descomenta
+  y comprueba que cargan en el navegador (el servicio público a veces falla).
 
-- Construyendo **FinTrack** (v2: presupuestos y despliegue público).
-- Mejorando **CountCal**: tests, captura y demo desplegada.
-- Practicando **SQL** con consultas sobre datos reales.
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Thewisst&show_icons=true&hide_border=true&locale=es" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thewisst&layout=compact&hide_border=true&locale=es" />
+-->
 
-### 📫 Contacto
+## 📫 Contacto
 
-[![Email](https://img.shields.io/badge/iefaz.miguelgomez113@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:iefaz.miguelgomez113@gmail.com)
+<div align="center">
+
+[![Email](https://img.shields.io/badge/iefaz.miguelgomez113%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iefaz.miguelgomez113@gmail.com)
+[![GitHub](https://img.shields.io/badge/Thewisst-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thewisst)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:134e4a,100:0f766e&height=120&section=footer" width="100%" alt="" />
+
+</div>
