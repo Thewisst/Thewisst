@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:134e4a&height=200&section=header&text=Miguel%20G%C3%B3mez&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Estudiante%20de%20Sistemas%20%C2%B7%20Backend%20con%20Python&descAlignY=56&descSize=17" width="100%" alt="Miguel Gómez" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:134e4a&height=200&section=header&text=Miguel%20G%C3%B3mez&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20con%20Python%20%C2%B7%20SQL%20%C2%B7%20Seguridad%20de%20la%20informaci%C3%B3n&descAlignY=56&descSize=17" width="100%" alt="Miguel Gómez" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0F766E&center=true&vCenter=true&width=620&lines=Python+%2B+SQL+%2B+Linux;Construyo+cosas+que+funcionan+y+se+entienden;Aprendiendo+backend+una+app+a+la+vez" width="620" height="60" alt="Escribiendo..." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0F766E&center=true&vCenter=true&width=650&lines=Python+%2B+SQL+%2B+Linux;Aprendo+seguridad+para+escribir+mejor+c%C3%B3digo;Construyo+cosas+que+funcionan+y+se+entienden" width="650" height="60" alt="Escribiendo..." />
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="380" alt="Programando" />
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="360" alt="Programando" />
 
 </div>
 
@@ -12,9 +12,9 @@
 
 - 🎓 Estudiante de **Técnico Profesional en Sistemas** en el TdeA (Medellín).
 - 🛠️ Me gusta el backend: modelar datos, validar entradas y dejar pruebas.
+- 🔐 En formación en **seguridad de la información**: riesgos, controles y desarrollo seguro.
 - 🌱 Aprendiendo **Docker**, despliegue y SQL sobre datos reales.
 - 🎯 Busco mi primera oportunidad como **desarrollador junior** o **soporte TI**.
-- 💬 Pregúntame por mis proyectos de Python o por cómo paso datos de Excel a SQL.
 
 ## 🧰 Stack
 
@@ -31,8 +31,21 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 <br>
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![SSH](https://img.shields.io/badge/SSH-4D4D4D?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel_avanzado-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+</div>
+
+### 🔐 Seguridad (formación)
+
+<div align="center">
+
+![ISO 27002](https://img.shields.io/badge/ISO_27002-0b5394?style=for-the-badge)
+![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
+![CVE/CVSS](https://img.shields.io/badge/CVE_%2F_CVSS-b91c1c?style=for-the-badge)
+![SIEM/SOC](https://img.shields.io/badge/SIEM_%2F_SOC-4b5563?style=for-the-badge)
+![Análisis de riesgos](https://img.shields.io/badge/An%C3%A1lisis_de_riesgos-0f766e?style=for-the-badge)
 
 </div>
 
@@ -43,6 +56,13 @@
 | **[FinTrack](https://github.com/Thewisst/fintrack)** | App full-stack con 14 tests y CI: modelo de datos, validación, API JSON | `Python` `FastAPI` `SQLite` |
 | **[CountCal](https://github.com/Thewisst/countcal)** | Integración con IA: foto → macronutrientes y registro diario | `Python` `Streamlit` `Gemini` |
 | **ExactaPay** | Proyecto integrador: modelado del dominio de pagos y documentación | `Análisis` `SQL` |
+
+## 🎓 Formación
+
+- **Ciberseguridad 2026 · Estud-ia (Corpogem)** — en curso, 6 sesiones: tríada CIA, análisis de riesgos, phishing, criptografía y controles ISO 27002, defensa en profundidad, SSDLC, CVE/CVSS y operación de SOC.
+- **Learn SQL · Codédex** — capítulo 1 de 4: `SELECT`, `DISTINCT`, `WHERE`, `LIKE`, `BETWEEN`, `ORDER BY`.
+- **Python · Codédex** — bot de Discord que consume una API REST y publica memes.
+- **Linux en la práctica** — servidor Ubuntu propio por SSH, servicios y modelos locales.
 
 ## 🐍 Actividad
 
