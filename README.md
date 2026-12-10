@@ -89,6 +89,7 @@
 
 [![Email](https://img.shields.io/badge/iefaz.miguelgomez113%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iefaz.miguelgomez113@gmail.com)
 [![GitHub](https://img.shields.io/badge/Thewisst-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thewisst)
+[![LinkedIn](https://img.shields.io/badge/Miguel_G%C3%B3mez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/miguel-gomez-62a176406/)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:134e4a,100:0f766e&height=120&section=footer" width="100%" alt="" />
 
