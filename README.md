@@ -14,6 +14,7 @@
 - 🛠️ Me gusta el backend: modelar datos, validar entradas y dejar pruebas.
 - 🔐 Aplico buenas prácticas de **seguridad de la información**: análisis de riesgos, controles y desarrollo seguro.
 - 🖥️ **Soporte de hardware** y fundamentos de Python certificados por Cisco Networking Academy.
+- 📚 Formación en ciberseguridad, redes y fundamentos de computación.
 - 🌱 Docker, despliegue y SQL sobre datos reales.
 - 🎯 Busco mi primera oportunidad como **desarrollador junior** o **soporte TI**.
 
@@ -37,6 +38,7 @@
 ![SSH](https://img.shields.io/badge/SSH-4D4D4D?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Platzi](https://img.shields.io/badge/Platzi-121F3D?style=for-the-badge&logo=platzi&logoColor=98CA3F)
 
 </div>
 
@@ -61,7 +63,7 @@
 
 ## 🧠 Conocimientos
 
-- **Ciberseguridad** — tríada CIA, análisis de riesgos, phishing e ingeniería social, criptografía, controles ISO 27002, defensa en profundidad, SSDLC, CVE/CVSS y operación de SOC.
+- **Ciberseguridad** — pentesting y escaneo de vulnerabilidades, análisis de malware, OWASP Top 10, DLP, ingeniería social, criptografía, ISO 27002, SSDLC y SOC.
 - **SQL** — `SELECT`, `DISTINCT`, `WHERE`, `LIKE`, `BETWEEN`, `ORDER BY` y diseño de consultas.
 - **Python** — scripts, consumo de APIs REST y un bot de Discord funcional.
 - **Linux** — administración de un servidor Ubuntu por SSH, servicios y modelos locales.
@@ -75,6 +77,16 @@
 | **Fundamentos de Python 1** | Cisco Networking Academy · TdeA | sep 2026 |
 | **Obsidian: Tu Segundo Cerebro con IA** | Hola Mundo | sep 2026 |
 | **AI Skills Fest 2026** | Microsoft | 2026 |
+
+
+### Ruta de ciberseguridad · Platzi
+
+[![Platzi](https://img.shields.io/badge/Ver_ruta_completa-121F3D?style=for-the-badge&logo=platzi&logoColor=98CA3F)](https://platzi.com/@iefaz.miguelgomez113/)
+
+- **Fundamentos** — redes informáticas de Internet y fundamentos de computación.
+- **Defensa y gestión** — seguridad para equipos técnicos, estrategia para empresas, protección de datos (DLP) y privacidad.
+- **Ataque y análisis** — pentesting, escaneo de vulnerabilidades, análisis de malware e ingeniería social.
+- **Riesgo, gobierno y datos** — OWASP Top 10, inteligencia para la ciberseguridad, ética de datos para IA y criptomonedas.
 
 ## 🐍 Actividad
 
