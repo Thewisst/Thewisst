@@ -56,7 +56,7 @@
 | **[CountCal](https://github.com/Thewisst/countcal)** | Integración con IA: foto → macronutrientes y registro diario | `Python` `Streamlit` `Gemini` |
 | **[discord-meme-bot](https://github.com/Thewisst/discord-meme-bot)** | Bot de Discord con cooldown, validación de respuestas y tests | `Python` `discord.py` `httpx` |
 
-## 🎓 Formación y conocimientos
+## 🧠 Conocimientos
 
 - **Ciberseguridad** — tríada CIA, análisis de riesgos, phishing e ingeniería social, criptografía, controles ISO 27002, defensa en profundidad, SSDLC, CVE/CVSS y operación de SOC.
 - **SQL** — `SELECT`, `DISTINCT`, `WHERE`, `LIKE`, `BETWEEN`, `ORDER BY` y diseño de consultas.
