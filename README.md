@@ -81,7 +81,6 @@
 
 ### Ruta de ciberseguridad · Platzi
 
-[![Platzi]
 
 - **Fundamentos** — redes informáticas de Internet y fundamentos de computación.
 - **Defensa y gestión** — seguridad para equipos técnicos, estrategia para empresas, protección de datos (DLP) y privacidad.
