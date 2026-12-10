@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:134e4a&height=200&section=header&text=Miguel%20%C3%81ngel%20G%C3%B3mez%20Vargas&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20con%20Python%20%C2%B7%20SQL%20%C2%B7%20Seguridad%20de%20la%20informaci%C3%B3n&descAlignY=56&descSize=17" width="100%" alt="Miguel Gómez" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0F766E&center=true&vCenter=true&width=650&lines=Python+%2B+SQL+%2B+Linux;La+seguridad+me+hace+escribir+mejor+c%C3%B3digo;Construyo+cosas+que+funcionan+y+se+entienden" width="650" height="60" alt="Escribiendo..." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0F766E&center=true&vCenter=true&width=650&lines=Python+%2B+SQL+%2B+Linux;La+seguridad+me+hace+escribir+mejor+c%C3%B3digo;Construyo+cosas+que+funcionan+y+se+entienden" width="650" height="50" alt="Escribiendo..." />
 
 <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="360" alt="Programando" />
 
